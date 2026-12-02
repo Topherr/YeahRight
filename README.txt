@@ -1,5 +1,5 @@
 YEAH RIGHT
-Version 0.5.4-beta
+Version 0.5.5-beta
 
 WHAT IT DOES
 ------------
@@ -110,6 +110,9 @@ NOTES
 
 VERSION HISTORY
 ---------------
+0.5.5-beta
+- Updated the TOC interface to 120107, 16001 for clients 12.1.7.71238, 1.60.1.71091.
+
 0.5.4-beta
 - Updated the TOC interface to 120105, 16001 for clients 12.1.5.70340, 1.60.1.70338.
 
